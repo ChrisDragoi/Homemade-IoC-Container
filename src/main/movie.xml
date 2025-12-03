@@ -1,0 +1,16 @@
+<beans>
+    <bean id="movieLister"
+          class="movies.MovieLister">
+        <property name="finder"
+            ref ="movies.MovieFinder"/>
+    </bean>
+
+    <bean id="sfMovieFinder"
+          class="movies.SFMovieFinder"
+          interface="movies.MovieFinder"/>
+
+    <bean id="allMovieFinder"
+          class="movies.AllMovieFinder"
+          interface="movies.MovieFinder"
+          primary="true"/>
+</beans>

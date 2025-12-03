@@ -1,0 +1,31 @@
+<beans>
+    <bean id="movieLister"
+          class="movies.MovieLister">
+        <property name="finder"
+                  ref="movies.MovieFinder"/>
+    </bean>
+
+    <bean id="sfMovieFinder"
+          class="movies.SFMovieFinder"
+          interface="movies.MovieFinder">
+        <property name="databaseAccess"
+                  ref="database.DatabaseAccess"/>
+    </bean>
+
+    <bean id="allMovieFinder"
+          class="movies.AllMovieFinder"
+          interface="movies.MovieFinder"
+          primary="true">
+        <property name="databaseAccess"
+                  ref="database.DatabaseAccess"/>
+    </bean>
+
+    <bean id="sqlDatabaseAccess"
+          class="database.SqlDatabaseAccess"
+          interface="database.DatabaseAccess"/>
+
+    <bean id="mongoDatabaseAccess"
+          class="database.MongoDatabaseAccess"
+          interface="database.DatabaseAccess"/>
+<!--          primary="true"/>-->
+</beans>
