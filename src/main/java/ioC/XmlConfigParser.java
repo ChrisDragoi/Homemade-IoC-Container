@@ -23,7 +23,6 @@ public class XmlConfigParser {
 
             doc.getDocumentElement().normalize();
 
-            // <bean ...> nodes
             NodeList beanNodes = doc.getElementsByTagName("bean");
 
             for (int i = 0; i < beanNodes.getLength(); i++) {
@@ -59,7 +58,6 @@ public class XmlConfigParser {
             def.setPrimary(true);
         }
 
-        // properties
         NodeList propNodes = beanElem.getElementsByTagName("property");
         for (int i = 0; i < propNodes.getLength(); i++) {
             Node pNode = propNodes.item(i);

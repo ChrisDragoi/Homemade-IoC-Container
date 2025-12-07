@@ -17,8 +17,4 @@ public class PropertyValue {
         return ref;
     }
 
-    public boolean isRef() {
-        return ref != null;
-    }
-
 }

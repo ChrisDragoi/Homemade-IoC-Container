@@ -4,11 +4,10 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 public class BeanDefinition {
-    private final String id;            // ex: "movieLister"
-    private final String className;     // ex: "movies.MovieLister"
-    private String interfaceName;       // ex: "movies.MovieFinder" (opțional)
-    private boolean primary;            // ex: primary="true"
-    // cheie = numele property-ului ("finder"), valoare = PropertyValue
+    private final String id;
+    private final String className;
+    private String interfaceName;
+    private boolean primary;
     private final Map<String, PropertyValue> properties = new LinkedHashMap<>();
 
     public BeanDefinition(String id, String className) {
